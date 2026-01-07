@@ -1,0 +1,9 @@
+flask
+pymongo
+python-jose[cryptography]
+bcrypt
+pdfplumber
+sentence-transformers
+numpy
+requests
+python-dotenv
